@@ -9,7 +9,6 @@ import java.time.Duration;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.Keys;
-import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
@@ -21,8 +20,6 @@ import org.testng.Assert;
 import com.Capium.Utilites.HelperClass;
 import com.Capium.Utilites.Log;
 import com.Capium365.Locators.Capium365_Receipts_PurchaseInvoice_Locators;
-
-import lombok.experimental.Helper;
 
 public class Capium365_Receipts_PurchaseInvoice_Actions {
 
@@ -95,9 +92,7 @@ public class Capium365_Receipts_PurchaseInvoice_Actions {
 			Assert.assertTrue(true,"Records found");
 		} else {
 			Assert.fail("No records found");
-
 		}
-
 	}
 
 	public void CLickonThreedot() {

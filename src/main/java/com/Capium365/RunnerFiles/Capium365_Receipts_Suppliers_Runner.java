@@ -18,3 +18,4 @@ import io.cucumber.testng.CucumberOptions;
 public class Capium365_Receipts_Suppliers_Runner extends AbstractTestNGCucumberTests{
 
 }
+

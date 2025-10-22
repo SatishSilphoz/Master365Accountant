@@ -6,23 +6,23 @@ Feature: Validate ManageTab
     When User Enter username
     Then Enter password
     Then Click on Loginbutton
-    Then Naviagte to ClientPortal
+    Then Naviagte to "365"
     
-    #Scenario: Verify Client Page
-    #When Click on Add Client button
-    #Then Validate Add New Client Page Should Display
-    #
-    #Scenario: Verify Add New Client Page
-    #When Click on Add Client button
-    #Then Enter Add Mandatory Details
-    #Then Verify Success Message
-    #
-    #Scenario: Verify Save and Send Invite to Threesixty
-    #When Click on Add Client button
-    #Then Enter Add Mandatory Details
-    #Then Click on Save and Send Invite to Threesixytyfive button
-    #Then Validate 365status should ResendInvitation
-    #
+    Scenario: Verify Client Page
+    When Click on Add Client button
+    Then Validate Add New Client Page Should Display
+    
+    Scenario: Verify Add New Client Page
+    When Click on Add Client button
+    Then Enter Add Mandatory Details
+    Then Verify Success Message
+    
+    Scenario: Verify Save and Send Invite to Threesixty
+    When Click on Add Client button
+    Then Enter Add Mandatory Details
+    Then Click on Save and Send Invite to Threesixytyfive button
+    Then Validate 365status should ResendInvitation
+    
     #Scenario: Verify Client Name ALready Exist  with save and Exit button
     #When Click on Add Client button
     #Then Enter Add Mandatory Details

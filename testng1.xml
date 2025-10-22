@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
-  <test thread-count="5" name="Test">
+<suite name="Capium365 Automation Suite" parallel="false">
+  <test name="Capium365 Test Execution" thread-count="5">
     <classes>
-      <!-- <class name="com.Capium365.RunnerFiles.Capium365_Dashboard_Runner"/>
+      <class name="com.Capium365.RunnerFiles.Capium365_Dashboard_Runner"/>
       <class name="com.Capium365.RunnerFiles.Capium365_Users_Runner"/>
       <class name="com.Capium365.RunnerFiles.Capium365_Receipts_Receipts_Runner"/>
       <class name="com.Capium365.RunnerFiles.Capium365_Receipts_CreditNotes_Runner"/>
@@ -13,19 +13,12 @@
       <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_CreditNotes_Runner"/>
       <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_Customers_Runner"/>
       <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_Estimates_Runner"/>
-      <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_Products_Runner"/> -->
-      <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_Invoices_Runner"/>
-      <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_CreditNotes_Runner"/>
-      <class name="com.Capium365.RunnerFiles.Capium365_Receipts_PurchaseInvoice_Runner"/>
-      <class name="com.Capium365.RunnerFiles.Capium365_Receipts_Receipts_Runner"/>
-      <class name="com.Capium365.RunnerFiles.Capium365_Receipts_CreditNotes_Runner"/>
-      <!--  <class name="com.Capium365.RunnerFiles.Capium365_BankTab_Runner"/>
-      <class name="com.Capium365.RunnerFiles.SoleTrader_Books_ForeignProperty_Runner"/>
-      <class name="com.Capium365.RunnerFiles.SoleTrader_books_Rule_Runner"/>
-      <class name="com.Capium365.RunnerFiles.SoleTrader_Books_SelfEmployeed_Runner"/>
-      <class name="com.Capium365.RunnerFiles.SoleTrader_Books_UkProperty_Runner"/>
-      <class name="com.Capium365.RunnerFiles.SoleTrader_BooksTab_Runner"/>
-      <class name="com.Capium365.RunnerFiles.SoleTrader_SourcesTab_Runner"/> -->
+      <class name="com.Capium365.RunnerFiles.Capium365_InvoicesTab_Products_Runner"/>
+      <class name="com.Capium365.RunnerFiles.Capium365_BankTab_Runner"/>
+      <class name="com.Capium365.RunnerFiles.ClientPortal_Imports_Runner"/>
+      <class name="com.Capium365.RunnerFiles.Client_Portal_ManageTab_Runner"/>
+      <class name="com.Capium365.RunnerFiles.Client_Portal_Users_Runner"/>
+       <class name="com.Capium365.RunnerFiles.Capium365_Receipts_PurchaseInvoice_Runner"/>
     </classes>
-  </test> <!-- Test -->
-</suite> <!-- Suite -->
+  </test>
+</suite>

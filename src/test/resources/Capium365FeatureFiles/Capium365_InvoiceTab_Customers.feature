@@ -1,23 +1,23 @@
 Feature: Click on invoice and verify customers page
 
-  Background: User login
+Background: User login
     Given Launch the browser
     And User need to enter the Application Url
-    And Click on Capium365 Client login
     When User Enter username
-    Then User Click on next button
-    And User enter OTP
-    And Click on verify account
-    And Redirect to365 client
+    Then Enter password
+    Then Click on Loginbutton
+    Then Naviagte to "365"
 
   @CustomerTab
   Scenario: Verify customer tab
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     And Click on customers
 
   @CustomerTab
   Scenario: Verify add customer with mandatory fields
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     And Click on customers
@@ -26,6 +26,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify add customer with non mandatory fields
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     And Click on customers
@@ -34,6 +35,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify cancel changes button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     And Click on customers
@@ -43,6 +45,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify contact details new line functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     And Click on customers
@@ -52,6 +55,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify address details new line functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     And Click on customers
@@ -61,6 +65,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify file uploading functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -69,6 +74,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify delete file functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -78,6 +84,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify add new customer cross button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -86,6 +93,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify search functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -96,6 +104,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify customer add button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -104,6 +113,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Customer checkbox verification
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -112,6 +122,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify record cancel functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -121,6 +132,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify copy button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -130,6 +142,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify delete yes button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -139,6 +152,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify delete no button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -148,6 +162,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify export functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -159,6 +174,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify archive yes button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -168,6 +184,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify archive no button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -177,6 +194,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify search functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -184,6 +202,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify customers all status dropdown functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -191,6 +210,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify export to functionality in main
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -202,6 +222,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify customer checkbox functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -209,6 +230,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items copy button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -217,6 +239,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items delete yes button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -225,6 +248,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items delete no button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -233,6 +257,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify record cancel functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -241,6 +266,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected item export functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -253,6 +279,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items archive yes button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -261,6 +288,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items archive no button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -269,6 +297,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items restore yes button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -277,6 +306,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify selected items restore no button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -285,6 +315,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify selected item cross button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -293,6 +324,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify add customer arrow functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -300,6 +332,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify mousehover edit functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -307,6 +340,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify mousehover delete yes button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -314,6 +348,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify mousehover delete no button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -321,6 +356,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify mousehover archive functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -328,6 +364,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify mousehover archive yes button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -336,6 +373,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify mousehover archive no button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -344,6 +382,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify pagination functionality in customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -351,6 +390,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab 
   Scenario: Verify previous and next page functionality in customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers
@@ -359,6 +399,7 @@ Feature: Click on invoice and verify customers page
 
   @CustomerTab
   Scenario: Verify Go to functionality in customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices
     When Click on arrow button
     When Click on customers

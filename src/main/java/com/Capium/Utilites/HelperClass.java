@@ -204,6 +204,10 @@ public class HelperClass {
 			System.out.println("Failed to scroll to element: " + e.getMessage());
 		}
 	}
+	
+	public static WebElement waitForVisibility(WebElement element) {
+		return getWait().until(ExpectedConditions.visibilityOf(element));
+	}
 
 	public static void highlightElement(WebElement element) {
 		WebDriver driver = HelperClass.getDriver();
@@ -234,6 +238,7 @@ public class HelperClass {
 		}
 	}
 
+	
 	public static boolean waitForTextPresent(By locator, String expectedText) {
 		try {
 			return getWait().until(ExpectedConditions.textToBePresentInElementLocated(locator, expectedText));
@@ -571,6 +576,7 @@ public class HelperClass {
 		}
 	}
 
+	
 	// Dropdown
 	public static void selectTimeFilter(WebElement dropdownElement, String filterToSelect) {
 		safeClick(dropdownElement); // dropdown open
@@ -1149,7 +1155,7 @@ public class HelperClass {
         }
     } 
 	
-	//365HelperClass
+	    //365HelperClass
 		public static void mouseHoverAndPerformActionnClientPortal(String tableAriaLabel, int rowIndex, String actionType) {
 	        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
 	        Actions actions = new Actions(driver);
@@ -1159,7 +1165,6 @@ public class HelperClass {
 	        } catch (Exception e) {
 	            System.out.println("Spinner not present or already disappeared.");
 	        }
-	 
 	 
 	        By tableLocator = By.xpath("//table[@aria-describedby='" + tableAriaLabel + "']");
 	        WebElement table = wait.until(ExpectedConditions.visibilityOfElementLocated(tableLocator));

@@ -1,18 +1,17 @@
 Feature: Dashboard Chart Validation
 
-  Background: Login into Capium Application
+Background: User login
     Given Launch the browser
     And User need to enter the Application Url
-    And Click on Capium365 Client login
     When User Enter username
-    Then User Click on next button
-    And User enter OTP
-    And Click on verify account
-    And Redirect to365 client
+    Then Enter password
+    Then Click on Loginbutton
+    Then Naviagte to "365"
 
   #Invoices Chart-------------------------------------------------
   @Dashboard
   Scenario: Validate Invoice dashboard chart for 'Time Filter'
+   When Search Client Name and ClickonGotoTreeSixtyFive
     When the user selects This Year from the filter dropdown
     Then the dashboard metrics should be visible
     And the chart should display month-wise labels
@@ -47,6 +46,7 @@ Feature: Dashboard Chart Validation
   #Transactions Chart---------------------------------------------------------
   @Dashboard
   Scenario: Validate Transactions dashboard chart for 'This Year'
+    When Search Client Name and ClickonGotoTreeSixtyFive
     When the user selects This Year from the Transactions filter dropdown
     Then the dashboard metrics should be visible
     And the chart should display month-wise labels
@@ -80,6 +80,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: User selects each account from the dropdown and verifies transaction data
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is logged in and navigates to the Transactions dashboard
     When the user opens the All Accounts dropdown
     Then the dropdown should display one or more account options dynamically
@@ -90,6 +91,7 @@ Feature: Dashboard Chart Validation
   #TopAccountNames================================================================================
   @Dashboard
   Scenario: Verify Top Account Names "<Time Filter>" donut chart displays correct data for selected time filter
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given user is on the Top Account Names dashboard
     When user selects "This Week" from the filter dropdown
     Then donut chart should be displayed
@@ -128,6 +130,7 @@ Feature: Dashboard Chart Validation
   #ExpensesFlow==========================================================================================
   @Dashboard
   Scenario: Verify Expenses "<Time Filter>" Flow donut chart displays correct data for selected time filter
+   When Search Client Name and ClickonGotoTreeSixtyFive   
     Given user is on the Expenses Flow dashboard
     When user selects Expenses Flow "This Week" from the filter dropdown
     Then donut chart should be displayed
@@ -166,6 +169,7 @@ Feature: Dashboard Chart Validation
   #TopEarners==============================================================================
   @Dashboard
   Scenario: Verify Top Earners "<Time Filter>" donut chart displays correct data for selected time filter
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given user is on the Top Earners dashboard
     When user selects Top Earners "This Week" from the filter dropdown
     Then donut chart should be displayed
@@ -204,6 +208,7 @@ Feature: Dashboard Chart Validation
   #SalesFlow================================================================================
   @Dashboard
   Scenario: Verify Sales Flow "<Time Filter>" donut chart displays correct data for selected time filter
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given user is on the Sales Flow dashboard
     When user selects Sales Flow "This Week" from the filter dropdown
     Then donut chart should be displayed
@@ -241,6 +246,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: Click + and Select "Invoices"
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is on the dashboard
     When the user clicks on the + icon and selects Invoices
     Then the Create New Invoice page should be displayed
@@ -281,6 +287,7 @@ Feature: Dashboard Chart Validation
   #Activity Screen Scenarios =======================================================================
  @Dashboard
   Scenario: Default filter selection on Activity tab
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is on the Activity tab
     Then "All" should be selected by default in the category dropdown
     And "This Month" should be selected in the time filter dropdown
@@ -288,6 +295,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: Filter Activity by "All Invoices"
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is on the Activity tab
     When the user selects "All Invoices" from the category dropdown
     Then only activity logs related to invoices should be shown
@@ -322,6 +330,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: Verify activity logs are filtered correctly by time range
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is on the Activity tab
     When user selects "This Week" from the Activity time filter dropdown
     Then activity logs should be displayed for "This Week"
@@ -349,6 +358,7 @@ Feature: Dashboard Chart Validation
   #Settings Scenarios: =========================================================================================
   @Dashboard
   Scenario: Add a new bank under My Business settings
+    When Search Client Name and ClickonGotoTreeSixtyFive
     When the user clicks on the Settings icon
     And the user selects "My Business" from the Settings dropdown
     And the user clicks "Add New Line" under Bank Details
@@ -358,12 +368,14 @@ Feature: Dashboard Chart Validation
   #Announcement Scenarios=======================================================================================
   @Dashboard
   Scenario: Verify Announcement tab in dashborad
+   When Search Client Name and ClickonGotoTreeSixtyFive
     Given User on dashboard and selects Announcement tab
     When user redirect to Announcement tab and verify any announcements is avilaible
 
   #Tickets Tab Scenarios :===============================================================================
   @Dashboard
   Scenario: Verify essential UI elements are present
+   When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is on the Support Ticket tab
     Then the "Add Support Ticket" button should be visible
     And the "search" bar should be visible
@@ -372,6 +384,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: Add a new support ticket
+    When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is on the Support Ticket tab
     Given the user clicks on the "Add Support Ticket" button
     When the user enters valid ticket details
@@ -414,12 +427,14 @@ Feature: Dashboard Chart Validation
   #Help Tab Scenario =====================================================================================
   @Dashboard
   Scenario: Verify Help tab in dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive 
     Given User on the dashboard and selects help tab
     When user should redirect to help information page
 
   #Profile Scenarios =====================================================================================
   @Dashboard
   Scenario: Open profile popup
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given the user is in Dashboard page
     When the user clicks the profile icon at the top-right corner
     Then a profile popup should be displayed
@@ -430,6 +445,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: Sign out using the profile popup
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given the profile popup is open
     When the user clicks the "Sign Out" button
     Then the user should be logged out
@@ -437,6 +453,7 @@ Feature: Dashboard Chart Validation
     
   @Dashboard
   Scenario Outline: Select a different theme color "<Theme Color>"
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given the profile popup is open
     When the user selects the "<Theme Color>" from the palette
     Then the application theme should change to "<Theme Color>"
@@ -456,6 +473,7 @@ Feature: Dashboard Chart Validation
 
   @Dashboard
   Scenario: Close profile popup by clicking outside
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given the profile popup is open
     When the user clicks outside the popup
     Then the profile popup should be closed

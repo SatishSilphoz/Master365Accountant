@@ -69,9 +69,7 @@ public class Capium365_Receipts_Supplier_Actions {
 		String actualAddSupplier = HelperClass.getText(By.xpath("//span[normalize-space()='Add New Supplier']"));
 		String expectedAddSupplier = "Add New Supplier";
 		if (actualAddSupplier.equals(expectedAddSupplier)) {
-
 			System.out.println("Add New Supplier is Displaying");
-
 		} else {
 			System.out.println("Add New Supplier is not Displaying");
 		}

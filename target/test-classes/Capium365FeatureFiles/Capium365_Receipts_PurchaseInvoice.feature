@@ -1,0 +1,606 @@
+Feature: Validating Purchase Invoice under Receipts tab
+
+Background: User login
+    Given Launch the browser
+    And User need to enter the Application Url
+    When User Enter username
+    Then Enter password
+    Then Click on Loginbutton
+    Then Naviagte to "365"
+
+  @PurchaseInvoice
+  Scenario: Verify PurchaseInvoice MainGrid
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    Then Verify UploadReceiptsSuppliername should Display in the grid
+    
+    
+    
+    
+    @PurchaseInvoice
+    Scenario: Verify PurchaseInvoice Approve and Publish and Verify in Bookeeping MainGrid
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    Then Mouse Hover and Edit the Purchase Invoice
+    And Select Account Name Dropdown
+    Then Click on Save and Exit button
+    Then Click on ApproveandPublish button
+    Then Click on C Icon and click on Bookkeeping Module
+    Then Search Client Name in Bookkeeping Module and Click
+    And Click on PurchasePurchases Tab in bk3dotzero
+    Then Search Publish  PurchaseInvoice and Verify
+    
+    
+    Scenario: validate Unpublish button Form Purchase Invoice Main Grid
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    And Click on Unpublish Icon
+    Then Click on C Icon and click on Bookkeeping Module
+    Then Search Client Name in Bookkeeping Module and Click
+    And Click on PurchasePurchases Tab in bk3dotzero
+    Then Search Publish  PurchaseInvoice and Verify
+    
+    Scenario: Verify Withdraw Approval
+     When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    Then Click on Approve button
+    Then Validate WithdrawApproval Succeess Message
+    
+    
+    Scenario: Validate Reject button Purchase Invoice Main Grid
+     When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    Then Click on reject button
+    Then Validate reject Message
+    
+    Scenario: Validate WithdrawRejection button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    Then Click on reject button
+    Then validate Withdraw Rejection button
+    
+    Scenario: Validate Publish button from Edit Purchase Invoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    And Mousehover and Click on Edit Purchase Invoice
+    Then Click on Approve with Aprrove and Publish button
+    Then Click on C Icon and click on Bookkeeping Module
+    Then Search Client Name in Bookkeeping Module and Click
+    And Click on PurchasePurchases Tab in bk3dotzero
+    Then Search Publish  PurchaseInvoice and Verify
+    
+       
+    Scenario: Validate Footer Mark as rejected PurchaseInvoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    And Click on Unpublish Icon
+    Then Select Checkboxx
+    Then Click on Mark as rejected
+    Then Validate Reject Message
+    
+    Scenario: Validate Footer Withdraw rejection Purchase Invoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    Then Select Checkboxx
+    Then Click on Mark as withdraw rejection
+    Then Valiate withdraw rejection Message
+    
+    
+    Scenario: Validate Footer mark as Approved Purchase Invoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Select Checkboxx
+    Then Click on Mark as approved footer option
+    Then Valiate Success Message 
+    
+    Scenario: Validate Footer Withdraw Approval Purchase Invoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    Then Select Checkboxx
+    Then Click on Withdraw footer option
+    Then Valiate WithdrawApproval Message
+    
+    
+     
+    Scenario: validate Footer Publish button Purchase Invoice
+     When Search Client Name and ClickonGotoTreeSixtyFive
+     When Click on Receipts Menu
+     Then Click on KeyBoardErrorRightt
+     And Click on Purhcase InvoicePage
+     Then Select Checkboxx
+     Then Click on Mark as approved footer option
+     Then Select Checkboxx
+     Then Click on publish button from footer
+     Then Click on C Icon and click on Bookkeeping Module
+     Then Search Client Name in Bookkeeping Module and Click
+     And Click on PurchasePurchases Tab in bk3dotzero
+     Then Search Publish  PurchaseInvoice and Verify
+    
+    Scenario: validate Footer Unpublish button Purchase Invoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Click on KeyBoardErrorRightt
+    And Click on Purhcase InvoicePage
+    Then Select Checkboxx
+    Then Click on Mark as approved footer option
+    Then Select Checkboxx
+    Then Click on footer unpublish button
+    Then Click on C Icon and click on Bookkeeping Module
+    Then Search Client Name in Bookkeeping Module and Click
+    And Click on SalesInvoice Tab in bk3dotzero
+    Then Search Publish Invoice and Verify
+    
+    
+    
+    
+  @PurchaseInvoice
+  Scenario: Validate Duplicate buttom in the main Grid
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    Then Valdiate DuplicateLogo in the Main Grid
+
+  @PurchaseInvoice
+  Scenario: Valdidate Duplicate popup
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    Then Click on Duplicate Logo in purchases
+    Then Validate Process Duplicate Upload Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Process Duplicate Upload popup with Yes button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    Then Click on Duplicate Logo in purchases
+    Then Click on yes button process Duplicate upload
+
+  @PurchaseInvoice
+  Scenario: Validate Process Duplicate Upload popup with No button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    When Click on Upload PurchaseInvoice button
+    Then Click on Choose File button
+    Then Click on uploadPurchaseInvoice2Buttton
+    Then Click on Duplicate Logo in purchases
+    Then Click on No button process upload Duplicate
+    Then Validate ProcessDuplicate upload po-pup Should Not Display
+
+  @PurchaseInvoice
+  Scenario: Validate search bar
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    And Click on search bar and enter data and Verify
+
+  @PurchaseInvoice
+  Scenario: Validate Date Dropdown
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Verify AllDropdown
+
+  @PurchaseInvoice
+  Scenario: Validate Export to Excel Functionlity
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    When Click on three dot
+    Then Click on Export to Excel button
+    When Click on three dot
+    Then Click on Export to Csv button
+    When Click on three dot
+    Then Click on Export to Pdf button
+
+  @PurchaseInvoice
+  Scenario: Validate NoofSuppliers
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then validateno of suppliers
+    Then Validate no of purchaseInvoices
+    Then Validate no of Total Amount
+
+  @PurchaseInvoice
+  Scenario: Validate MousehoverEditIcon
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on CrossButton in EditPurchaseInvoiceScreen and PurchaseInvoice Maingrid Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Confirm Delete button in Purchase Invoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonDeleteIcon
+    Then Select CheckBox
+    Then Click on yes button
+
+  @PurchaseInvoice
+  Scenario: Validate Confirm Archive button in PurchaseInvoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and Click on Archive Icon
+    Then Click on Confirm Archive Popup Yes button
+
+  @PurchaseInvoice
+  Scenario: Validate Mousehover Three dot in purchaseInvoice
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and Click on Threedot
+    Then Click on Preview button
+    Then Click on Close button
+    Then Mousehover and Click on Threedot
+    Then Click on History button
+    Then Click on Close button
+
+  @PurchaseInvoice
+  Scenario: Validate Pagination
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Select pagination dropdown in Purchase tab and Validate
+
+  @PurchaseInvoice
+  Scenario: Validate File Icon
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on File Icon
+    Then Click on Close button
+
+  @PurchaseInvoice
+  Scenario: Validate File Icon Donwload Logo
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on File Icon
+    Then Click on File Donwload Icon
+    Then Click on Close button
+
+  @PurchaseInvoice
+  Scenario: Validate File without Change any data and Save
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on File Icon
+    Then Click on Save button
+
+  @PurchaseInvoice
+  Scenario: Valdiate Footer Options
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on CheckBox
+    Then Validate Footer Options Should Display
+
+  @PurchaseInvoice
+  Scenario: Valdiate Edit Purchase Invoice Page Through ID
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Purchase invoice Id
+    Then Validate Edit Purhase Invoice Should Display
+
+  @PurchaseInvoice
+  Scenario: Valdiate Discount type Edit Purchase Invoice Page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Purchase invoice Id
+    Then Select Discount type dropdown
+    Then Click in Currency Dropdown
+    Then Click on Save and Exit button
+
+  @PurchaseInvoice
+  Scenario: Validate Currency dropdown EditPurchaseInvoice Page using save button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Purchase invoice Id
+    Then Click in Currency Dropdown
+
+  @PurchaseInvoice
+  Scenario: Validate settings icon in Edit purchase Invoices page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Purchase invoice Id
+    Then Click in settings Icon
+    Then Validate Settings popup should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Add Suplier EditPurchaseInvoicePage
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Add Supplier button
+    Then Enter Supplier Name
+    Then CLick on Save button
+
+  @PurchaseInvoice
+  Scenario: Validate Add Suplier EditPurchaseInvoicePage cancel changes
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Add Supplier button
+    Then Enter Supplier Name
+    Then Click on Cancel Changes button
+
+  @PurchaseInvoice
+  Scenario: Validate Back to Purchase Invoice Link
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Add Supplier button
+    Then Click on Back to Purchase Invoice Link
+    Then Validate Edit Edit Purchase Invoice Page Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Cross button in Add new Supplier in Edit Purchase Invoice Screen
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Add Supplier button
+    Then Click on Close button
+    Then Validate Supplier Main grid Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Edit Supplier button in Edit Purchase Invoice Page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Edit Icon
+    Then Edit Supplier Page Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Close Supplier button in Edit Purchase Invoice Page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Edit Icon
+    Then Click on Close button
+    Then Validate Supplier Main grid Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Back to Purchase Invoices link Edit Supplier Page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Edit Icon
+    Then Click on Back to Purchase Invoice Link
+    Then Validate Edit Edit Purchase Invoice Page Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate History button in Edit Supplier Page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Edit Icon
+    Then Click on History Tab
+    Then Validate History Page Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate HisroryTab Close button in Edit supplier Page
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Edit Icon
+    Then Click on History Tab
+    Then Click on Close button
+    Then Validate Supplier Main grid Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Add AnotherItem without product and Sercice Name in Edit Purchase Invoices
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Mousehover and ClickonEditIcon
+    Then Click on Add another Item
+    Then Enter All the Details
+    Then Click on Save and Exit button
+
+  @PurchaseInvoice
+  Scenario: Validate Statusdropdown and Verify Column
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Status dropdown and verify
+
+  @PurchaseInvoice
+  Scenario: Validate Footer Cancel button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Footer Cancel Link Should Display
+    Then Click on Cancel Link
+    Then Checkbox sould Unchecked
+
+  @PurchaseInvoice
+  Scenario: Validate BukEdit in Footer Options
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Bulk Edit
+    Then Validate Bulk Edit popup Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Supplier dropdown bulkEdit popup with save Button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Bulk Edit
+    Then Validate Supplier Dropdown
+    Then Click on Save1 Button
+    Then Validate Supplier should Display in the Grid
+
+  @PurchaseInvoice
+  Scenario: Validate VAT Rate Dropdown bulkEdit popup with Save button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Bulk Edit
+    Then Clik on VAT Rate Dropdown
+    Then Click on Save1 Button
+
+  @PurchaseInvoice
+  Scenario: Validate CrossButton in Bulk Edit popup
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Bulk Edit
+    Then Click on Close Button in BulkEditPopup
+    Then Validate Purchase Invoice main grid should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Footer Delete button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Footer Delete Button
+    Then ConfirmDelete Popup Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Confirm Delete Popup
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Footer Delete Button
+    Then Select CheckBox
+    Then Click on yes button
+    Then Validate Purchase Invoice main grid should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Confirm Delete No button in Popup
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Footer Delete Button
+    Then Click on No Button
+    Then Confirm delete popup Should not Display
+
+  @PurchaseInvoice
+  Scenario: Validate Footer Excel button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Excel buttton
+    Then Click on CSV buttton
+    Then Click on PDF buttton
+
+  @PurchaseInvoice
+  Scenario: Validate Archive button in Footer
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Archive  button footer
+    Then Valdiate Archive popup Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate CofirmaArchiveButton with yes button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Archive  button footer
+    Then Valdiate Archive popup Should Display
+    Then Click on yes button
+    Then Validate Record should Display as Archived
+
+  @PurchaseInvoice
+  Scenario: Validate Restore button in Footer
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Restore  button footer
+    Then Valdiate Restore popup Should Display
+
+  @PurchaseInvoice
+  Scenario: Validate Restore button in Footer with Yes button
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Click on Particular Check box
+    Then Click on Restore  button footer
+    Then Click on yes button
+    Then Status Should Display as ToReview
+
+  @PurchaseInvoice
+  Scenario: Validate NextButton Purchase Invoice Menu
+    When Search Client Name and ClickonGotoTreeSixtyFive
+    When Click on Receipts Menu
+    Then Verify PurchaseInvoice Page
+    Then Validate Next button

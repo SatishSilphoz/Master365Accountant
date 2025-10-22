@@ -89,8 +89,17 @@ public class LoginStepDefination {
 	    loginpage.ClickOnLoginButton();
 	}
  
-	@Then("Naviagte to ClientPortal")
-	public void naviagte_to_client_portal() throws Throwable {
-	    loginpage.navigateToCapium365Module();
+//	@Then("Naviagte to ClientPortal")
+//	public void naviagte_to_client_portal() throws Throwable {
+//	    loginpage.navigateToCapium365Module();
+//	}
+	
+	@Then("Naviagte to {string}")
+	public void naviagte_to(String moduleName) throws Throwable  {
+		loginpage.navigateToCapium365Module(moduleName);
+		StepTracker.setCurrentStep("redirect to {string} module");
+		Log.info("redirect to Client Portal module successfully.");
 	}
+	
+	
 }

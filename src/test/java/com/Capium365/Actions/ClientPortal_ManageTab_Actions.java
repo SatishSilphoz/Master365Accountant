@@ -42,6 +42,7 @@ import com.Capium365.Locators.Capium365_Users_Locators;
 import com.Capium365.Locators.ClientPortal_ManageTab_Locators;
 
 import org.openqa.selenium.Keys;
+import org.openqa.selenium.StaleElementReferenceException;
 
 import java.time.Duration;
 
@@ -270,48 +271,102 @@ public class ClientPortal_ManageTab_Actions {
 //    
 //    }
     
-    public void validateSearchandNaviagteto365() throws Throwable {
+//    public void validateSearchandNaviagteto365() throws Throwable {
+//        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(40));
+//
+//        try {
+//            // 🔹 Step 1: Wait until SearchBar is ready
+//            WebElement searchBar = wait.until(ExpectedConditions.elementToBeClickable(managelocator.SearchBar));
+//            searchBar.clear();
+//
+//            // 🔹 Step 2: Enter search text slowly
+//            String searchText = "Bank_Rule_By_LImited";
+//            for (char c : searchText.toCharArray()) {
+//                searchBar.sendKeys(Character.toString(c));
+//                Thread.sleep(200); // mimic human typing
+//            }
+//
+//            //Step 3: Wait a bit for results to load
+//            HelperClass.sleep1(3000);
+//
+//            // 🔹 Step 4: Try to locate first row
+//            WebElement firstRow = driver.findElement(
+//                By.xpath("//table[@aria-describedby='Invited to 365 list Table']/tbody/tr[1]")
+//            );
+//
+//            // ✅ Row found → hover
+//            HelperClass.hoverOverElement(firstRow);
+//            HelperClass.sleep1(2000);
+//
+//            // 🔹 Step 5: Try to find login button inside the row
+//            WebElement loginBtn = firstRow.findElement(By.xpath(".//mat-icon[text()='login']/parent::button"));
+//
+//            // ✅ Click login button
+//            HelperClass.clickUsingJS(loginBtn);
+//            HelperClass.sleep1(3000);
+//            System.out.println("Clicked on Go To 365 button successfully.");
+//
+//        } catch (NoSuchElementException e) {
+//            System.out.println("No row or login button found for: Bank_Rule_By_LImited");
+//        } catch (Exception e) {
+//            System.out.println("Unexpected error: " + e.getMessage());
+//        }
+//    }
+    public void validateSearchAndNavigateTo365() throws Throwable {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(40));
-
+        String searchText = "Bank_Rule_By_LImited_Client";
+ 
         try {
-            // 🔹 Step 1: Wait until SearchBar is ready
+            //Type in search box
             WebElement searchBar = wait.until(ExpectedConditions.elementToBeClickable(managelocator.SearchBar));
             searchBar.clear();
-
-            // 🔹 Step 2: Enter search text slowly
-            String searchText = "Bank_Rule_By_LImited";
             for (char c : searchText.toCharArray()) {
                 searchBar.sendKeys(Character.toString(c));
-                Thread.sleep(200); // mimic human typing
+                Thread.sleep(100);
             }
-
-            //Step 3: Wait a bit for results to load
-            HelperClass.sleep1(3000);
-
-            // 🔹 Step 4: Try to locate first row
-            WebElement firstRow = driver.findElement(
-                By.xpath("//table[@aria-describedby='Invited to 365 list Table']/tbody/tr[1]")
-            );
-
-            // ✅ Row found → hover
-            HelperClass.hoverOverElement(firstRow);
-            HelperClass.sleep1(2000);
-
-            // 🔹 Step 5: Try to find login button inside the row
-            WebElement loginBtn = firstRow.findElement(By.xpath(".//mat-icon[text()='login']/parent::button"));
-
-            // ✅ Click login button
-            HelperClass.clickUsingJS(loginBtn);
-            HelperClass.sleep1(3000);
-            System.out.println("Clicked on Go To 365 button successfully.");
-
-        } catch (NoSuchElementException e) {
-            System.out.println("No row or login button found for: Bank_Rule_By_LImited");
+ 
+            //  Wait for table rows to load
+            By tableRows = By.xpath("//table[@aria-describedby='Invited to 365 list Table']//tr[contains(@class,'mat-mdc-row')]");
+            wait.until(ExpectedConditions.numberOfElementsToBeMoreThan(tableRows, 0));
+ 
+            // Wait until row with client name is visible
+            String rowXpath =
+                "//table[@aria-describedby='Invited to 365 list Table']//tr[" +
+                ".//td//*[contains(translate(normalize-space(.), 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), '" +
+                searchText.toLowerCase() + "')]]";
+ 
+            WebElement targetRow = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(rowXpath)));
+            ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView(true);", targetRow);
+            HelperClass.hoverOverElement(targetRow);
+ 
+            // Locate login button inside that row (re-locate fresh)
+            By loginBtnLocator = By.xpath(rowXpath + "//mat-icon[normalize-space(text())='login']/parent::button");
+ 
+            // Wait for login button to be clickable
+            WebElement loginBtn = wait.until(ExpectedConditions.elementToBeClickable(loginBtnLocator));
+            Assert.assertTrue(loginBtn.isDisplayed(), "Login button not visible for client: " + searchText);
+ 
+            //  Click login (try normal click first, then JS click)
+            try {
+                loginBtn.click();
+            } catch (Exception e) {
+                System.out.println("Normal click failed, using JS click...");
+                ((JavascriptExecutor) driver).executeScript("arguments[0].click();", loginBtn);
+            }
+ 
+            // Step 6: Verify navigation (page or URL)
+            wait.until(ExpectedConditions.urlContains("365"));
+            String currentUrl = driver.getCurrentUrl();
+            Assert.assertTrue(currentUrl.contains("365"), "Navigation failed to client 365 page for: " + searchText);
+ 
+            System.out.println("Successfully logged in to client: " + searchText);
+ 
+        } catch (StaleElementReferenceException e) {
+            Assert.fail("DOM refreshed — stale element encountered while clicking login for: " + searchText, e);
         } catch (Exception e) {
-            System.out.println("Unexpected error: " + e.getMessage());
+            Assert.fail("Unexpected error during validation for: " + searchText + " | " + e.getMessage(), e);
         }
     }
-
     
 
 

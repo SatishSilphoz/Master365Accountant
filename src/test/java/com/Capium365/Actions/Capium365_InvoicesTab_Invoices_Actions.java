@@ -164,6 +164,7 @@ public class Capium365_InvoicesTab_Invoices_Actions {
 		HelperClass.captureScreenshot("mandatory fields required message verified");
 
 	}
+	
 
 	public void Clickoneditcompanydetailswithgivingmandetailsandverify() throws InterruptedException {
 
@@ -227,6 +228,25 @@ public class Capium365_InvoicesTab_Invoices_Actions {
 	}
 
 	public void Fillthemandatorydetailsandclickaddrowandsave() throws InterruptedException {
+
+		HelperClass.safeSendKeys(By.xpath("(//input[normalize-space(@formcontrolname)='fullName'])[1]"), "Raja");
+
+		HelperClass.safeSendKeys(By.xpath("(//input[normalize-space(@formcontrolname)='email'])[1]"),
+				"rajasekharsriram56@gmail.com");
+
+		Thread.sleep(2000);
+		HelperClass.clickUsingJS(By.xpath("//a[normalize-space(text())='Add New line']"));
+		Thread.sleep(2000);
+		HelperClass.safeSendKeys(By.xpath("(//input[normalize-space(@formcontrolname)='name'])[2]"), "Rajasekhar");
+		Thread.sleep(2000);
+		HelperClass.safeSendKeys(By.xpath("(//input[normalize-space(@formcontrolname)='email'])[2]"),
+				"rajasekharsriram33@gmail.com");
+
+		HelperClass.clickUsingJS(By.xpath("(//span[normalize-space(@class)='mat-button-wrapper'])[16]"));
+
+	}
+//	Extracode
+	public void Fillthemandatorydetailsandclickaddrowandsavea() throws InterruptedException {
 
 		HelperClass.safeSendKeys(By.xpath("(//input[normalize-space(@formcontrolname)='fullName'])[1]"), "Raja");
 
@@ -1029,7 +1049,7 @@ public class Capium365_InvoicesTab_Invoices_Actions {
 	        WebElement searchBox = wait.until(ExpectedConditions.elementToBeClickable(
 	                By.id("txtSearch")));   // replace with your actual locator if different
 	        searchBox.clear();
-	        searchBox.sendKeys("INV140" + Keys.TAB);
+	        searchBox.sendKeys("INV152" + Keys.TAB);
 	        
 	        
 	        Thread.sleep(2000);
@@ -1037,10 +1057,10 @@ public class Capium365_InvoicesTab_Invoices_Actions {
 
 	        // Wait for the invoice button to appear after search
 	        WebElement invoiceElement = wait.until(ExpectedConditions.visibilityOfElementLocated(
-	                By.xpath("//button[normalize-space()='INV140']")));
+	                By.xpath("//button[normalize-space()='INV152']")));
 
 	        String actualInvoiceID = invoiceElement.getText().trim();
-	        String expectedInvoiceID = "INV140";
+	        String expectedInvoiceID = "INV152";
 
 	        if (actualInvoiceID.equals(expectedInvoiceID)) {
 	            System.out.println("Invoice is Displaying");

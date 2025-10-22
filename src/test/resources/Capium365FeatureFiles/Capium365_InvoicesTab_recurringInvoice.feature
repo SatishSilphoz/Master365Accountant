@@ -1,23 +1,23 @@
 Feature: Click on recurring invoice
 
-  Background: Login into Capium Application
+Background: User login
     Given Launch the browser
     And User need to enter the Application Url
-    And Click on Capium365 Client login
     When User Enter username
-    Then User Click on next button
-    And User enter OTP
-    And Click on verify account
-    And Redirect to365 client
+    Then Enter password
+    Then Click on Loginbutton
+    Then Naviagte to "365"
 
   @RecurringInvoiceTab
   Scenario: Verify recurring invoice tab
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
 
   @RecurringInvoiceTab
   Scenario: Verify add recurring invoice button functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -25,6 +25,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify edit button in company details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -33,6 +34,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify edit company details without giving mandatory details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -42,6 +44,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify edit company details with giving mandatory details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -51,6 +54,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify edit company details cancel button
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -60,6 +64,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify add customer with mandatory fields
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -69,6 +74,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify add customer with non mandatory fields
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -78,6 +84,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify existing customer in add new recurring invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -86,6 +93,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify Add new line functionality in contact details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -95,6 +103,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify Add new line cross button functionality in contact details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -105,6 +114,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify Add new line functionality in address details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -114,6 +124,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify Add new line cross button functionality in address details
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -124,6 +135,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify save button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -133,6 +145,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify cancel changes button functionality in add new customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -143,6 +156,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify settings option of customer
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -152,6 +166,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Due date and verify in recurring invoices
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -161,6 +176,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Repeat invoice check box and verify in invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -170,6 +186,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Discount option and verify value
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -179,6 +196,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Add item and verify
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -188,6 +206,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify add bank functionality
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -198,6 +217,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify save and new recurring invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -210,6 +230,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify save and continue recurring invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -222,6 +243,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: Verify save and exit recurring invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -234,6 +256,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify cancel changes in recurring invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -245,6 +268,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Add new recurring invoice plus button and verify
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -253,6 +277,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Checkbox verification
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -261,6 +286,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Export to excel
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -270,6 +296,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Export to csv
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -279,6 +306,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Export to pdf
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -288,6 +316,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Search recurring invoice and verify in invoice dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -295,6 +324,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify all status in invoice dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -302,6 +332,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab 
   Scenario: verify all time recurring invoice dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -309,6 +340,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: verify check box for recurring invoice
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -316,6 +348,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: export excel for recurring invoice main dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -324,6 +357,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: export csv recurring invoice main dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -332,6 +366,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: export pdf recurring invoice main dashboard
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -340,6 +375,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify actions export to excel
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -348,6 +384,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify actions export to csv
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page
@@ -356,6 +393,7 @@ Feature: Click on recurring invoice
 
   @RecurringInvoiceTab
   Scenario: Verify actions export to pdf
+  When Search Client Name and ClickonGotoTreeSixtyFive
     Given Click on invoices tab
     When Click on arrow button in invoice tab
     Then Click on recurring invoice and verify page

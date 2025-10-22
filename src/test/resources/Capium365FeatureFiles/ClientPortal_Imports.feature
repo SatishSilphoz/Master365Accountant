@@ -1,12 +1,12 @@
 Feature: Validate Imports Tab
  
-  Background: User login
+Background: User login
     Given Launch the browser
     And User need to enter the Application Url
     When User Enter username
     Then Enter password
     Then Click on Loginbutton
-    Then Naviagte to ClientPortal
+    Then Naviagte to "365"
     
     #Scenario: Validate Clients  Imports
     #When Click on Imports Menu

@@ -43,7 +43,7 @@ public class ClientPortal_ManageTab_Stepdefination {
     }
     @When("Search Client Name and ClickonGotoTreeSixtyFive")
     public void search_client_name_and_clickon_goto_tree_sixty_five() throws Throwable {
-        cpmanageActions.validateSearchandNaviagteto365();
+        cpmanageActions.validateSearchAndNavigateTo365();
     }
  
     @Then("Vaidate ThreeSixtyFiveDahsBoardShouldDisplay")
